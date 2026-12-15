@@ -13,7 +13,7 @@
 
 ---
 
-<div align="center"><sub>VISUAL LANGUAGE / MUTED SAGE · WARM CREAM · DEEP BURGUNDY</sub></div>
+<div align="center"><sub>VISUAL LANGUAGE / CRIMSON RED · WARM WHITE · ANTIQUE GOLD</sub></div>
 
 ## 01 / Identity module
 
@@ -23,7 +23,7 @@ I’m a 2026 B.Tech Biomedical Engineering graduate transitioning into software 
 
 ## 02 / Technology constellation
 
-*Signal lights pulse gently across the constellation; orbital markers and the journey trace add restrained motion.*
+*The visual system uses crisp orbital geometry, a linear engineering timeline and restrained crimson-and-gold signal markers.*
 
 <div align="center"><img src="assets/skill-constellation.svg" alt="Technology constellation: backend, frontend, cloud and DevOps, AI and machine learning" width="100%"></div>
 
