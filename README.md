@@ -37,25 +37,15 @@ I’m a 2026 B.Tech Biomedical Engineering graduate transitioning into software 
 
 ## 03 / Featured experiment — PulseOps AI
 
-<sub>ACTIVE BUILD · MODULAR MONOLITH · FULL-STACK OBSERVABILITY CONCEPT</sub>
+<sub>APPLICATION OBSERVABILITY · LOG EXPLORATION · AI-ASSISTED INCIDENT MANAGEMENT</sub>
 
 **[PulseOps-AI →](https://github.com/floridaalan/PulseOps-AI)**
 
-An application monitoring, log exploration and AI-assisted incident management platform. The repository currently contains a working foundation for identity, authentication, workspace administration and the application shell. Broader observability and AI capabilities are planned follow-on phases—not completed features.
+PulseOps-AI is a full-stack engineering project exploring how application telemetry, centralized logs and AI-assisted workflows can come together to make system operations easier to understand.
 
-<div align="center"><img src="assets/project-architecture.svg" alt="PulseOps AI current foundation and planned observability integrations" width="100%"></div>
+Its architecture brings together a React interface, a Spring Boot backend and a data layer, with an observability stack and intelligent incident-support capabilities as part of the broader concept.
 
-**Implemented foundation**
-- Spring Boot backend with first-administrator setup, login, refresh / logout flow and role-aware access.
-- React frontend with setup and authentication flows, protected routes, workspace settings and user administration.
-- MySQL persistence and Docker Compose orchestration for the core application.
-- Optional Prometheus, Loki and Grafana services defined in the observability Compose profile.
-
-**Next engineering milestones**
-- Demo data and core observability views for telemetry, logs and incident workflows.
-- Optional Prometheus and Loki adapters.
-- AI-assisted incident analysis with deterministic fallback.
-- CI validation, deployment hardening and a cloud-hosted environment.
+<div align="center"><img src="assets/project-architecture.svg" alt="PulseOps AI high-level architecture concept" width="100%"></div>
 
 ## 04 / Project archive
 
