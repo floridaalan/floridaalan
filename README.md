@@ -13,6 +13,8 @@
 
 ---
 
+<div align="center"><sub>VISUAL LANGUAGE / MUTED SAGE · WARM CREAM · DEEP BURGUNDY</sub></div>
+
 ## 01 / Identity module
 
 I’m a 2026 B.Tech Biomedical Engineering graduate transitioning into software engineering. I’m interested in dependable applications: clean backend design, secure APIs, observable services and practical uses of intelligent systems.
@@ -20,6 +22,8 @@ I’m a 2026 B.Tech Biomedical Engineering graduate transitioning into software 
 > **Working principle** — Build with curiosity. Validate with evidence. Improve with intent.
 
 ## 02 / Technology constellation
+
+*Signal lights pulse gently across the constellation; orbital markers and the journey trace add restrained motion.*
 
 <div align="center"><img src="assets/skill-constellation.svg" alt="Technology constellation: backend, frontend, cloud and DevOps, AI and machine learning" width="100%"></div>
 
