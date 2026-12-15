@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/observatory-banner.svg" alt="The Engineering Observatory — observatory-inspired engineering console" width="100%">
+<img src="https://raw.githubusercontent.com/floridaalan/floridaalan/main/assets/observatory-banner.svg" alt="The Engineering Observatory — observatory-inspired engineering console" width="100%">
 <img src="https://avatars.githubusercontent.com/u/128455442?v=4" alt="GitHub profile avatar" width="112">
 
 **FLORIDA ALAN** · SOFTWARE ENGINEERING / SYSTEMS / APPLIED AI
